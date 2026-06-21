@@ -31,7 +31,12 @@ export default function ContactPage() {
             <div className="mt-8 grid gap-4">
               {[
                 { icon: MapPin, title: "Location", text: "Ekiti State, Nigeria" },
-                { icon: Mail, title: "Email", text: "hello@chalkseedinitiative.org" },
+                {
+                  icon: Mail,
+                  title: "Email",
+                  text: "hello@chalkseedinitiative.org",
+                  href: "mailto:cathrine.olusolaa@gmail.com"
+                },
                 { icon: Phone, title: "Phone", text: "+2347069196511" }
               ].map((item) => (
                 <div key={item.title} className="flex gap-4 rounded-lg bg-white p-5 shadow-sm">
@@ -40,7 +45,16 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h2 className="font-black text-ink">{item.title}</h2>
-                    <p className="mt-1 text-ink/68">{item.text}</p>
+                    {item.href ? (
+                      <a
+                        href={item.href}
+                        className="mt-1 inline-block text-ink/68 transition hover:text-lagoon"
+                      >
+                        {item.text}
+                      </a>
+                    ) : (
+                      <p className="mt-1 text-ink/68">{item.text}</p>
+                    )}
                   </div>
                 </div>
               ))}

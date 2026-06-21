@@ -53,7 +53,12 @@ export function SiteFooter() {
               </li>
               <li className="flex gap-3">
                 <Mail aria-hidden="true" className="mt-0.5 shrink-0" size={18} />
-                hello@chalkseedinitiative.org
+                <a
+                  href="mailto:cathrine.olusolaa@gmail.com"
+                  className="transition hover:text-white"
+                >
+                  hello@chalkseedinitiative.org
+                </a>
               </li>
               <li className="flex gap-3">
                 <Phone aria-hidden="true" className="mt-0.5 shrink-0" size={18} />
