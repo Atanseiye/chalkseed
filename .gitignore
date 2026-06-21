@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# local env
+.env*
+!.env.example
+
+# logs and local runtime
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.server/
+
+# TypeScript
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
