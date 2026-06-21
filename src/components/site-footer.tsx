@@ -57,7 +57,7 @@ export function SiteFooter() {
               </li>
               <li className="flex gap-3">
                 <Phone aria-hidden="true" className="mt-0.5 shrink-0" size={18} />
-                +234 000 000 0000
+                +2347069196511
               </li>
             </ul>
           </div>

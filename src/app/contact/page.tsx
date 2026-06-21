@@ -32,7 +32,7 @@ export default function ContactPage() {
               {[
                 { icon: MapPin, title: "Location", text: "Ekiti State, Nigeria" },
                 { icon: Mail, title: "Email", text: "hello@chalkseedinitiative.org" },
-                { icon: Phone, title: "Phone", text: "+234 000 000 0000" }
+                { icon: Phone, title: "Phone", text: "+2347069196511" }
               ].map((item) => (
                 <div key={item.title} className="flex gap-4 rounded-lg bg-white p-5 shadow-sm">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-skywash text-lagoon">
