@@ -52,28 +52,45 @@ export default function AboutPage() {
               description={founderProfile.summary}
             />
           </Reveal>
-          <div className="mt-10 grid gap-5 lg:grid-cols-[0.8fr_1.2fr]">
+          <div className="mt-10 grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">
             <Reveal>
-              <div className="rounded-lg border border-ink/10 bg-white p-6 shadow-sm">
-                <p className="text-sm font-bold uppercase tracking-[0.12em] text-coral">
-                  {founderProfile.title}
-                </p>
-                <h2 className="mt-3 text-2xl font-black text-ink">{founderProfile.name}</h2>
-                <p className="mt-2 flex items-center gap-2 font-semibold text-ink/65">
-                  <MapPin aria-hidden="true" size={18} />
-                  {founderProfile.location}
-                </p>
-                <div className="mt-6 grid gap-3">
-                  {[
-                    { icon: GraduationCap, label: "25+ years in education" },
-                    { icon: UsersRound, label: "1,700+ pupils impacted" },
-                    { icon: Award, label: "Instructional leadership and mentorship" }
-                  ].map((item) => (
-                    <div key={item.label} className="flex items-center gap-3 rounded-md bg-skywash p-3">
-                      <item.icon aria-hidden="true" className="text-lagoon" size={21} />
-                      <span className="font-bold text-ink">{item.label}</span>
-                    </div>
-                  ))}
+              <div className="overflow-hidden rounded-lg border border-ink/10 bg-white shadow-soft">
+                <div className="relative aspect-[3/4] bg-skywash">
+                  <Image
+                    src={founderProfile.image}
+                    alt="Catherine Olusola, founder of ChalkSeed Initiative"
+                    fill
+                    sizes="(min-width: 1024px) 34vw, 100vw"
+                    className="object-cover object-top"
+                    priority={false}
+                  />
+                </div>
+                <div className="p-6">
+                  <p className="text-sm font-bold uppercase tracking-[0.12em] text-coral">
+                    {founderProfile.title}
+                  </p>
+                  <h2 className="mt-3 text-2xl font-black text-ink">
+                    {founderProfile.name}
+                  </h2>
+                  <p className="mt-2 flex items-center gap-2 font-semibold text-ink/65">
+                    <MapPin aria-hidden="true" size={18} />
+                    {founderProfile.location}
+                  </p>
+                  <div className="mt-6 grid gap-3">
+                    {[
+                      { icon: GraduationCap, label: "25+ years in education" },
+                      { icon: UsersRound, label: "1,700+ pupils impacted" },
+                      { icon: Award, label: "Instructional leadership and mentorship" }
+                    ].map((item) => (
+                      <div
+                        key={item.label}
+                        className="flex items-center gap-3 rounded-md bg-skywash p-3"
+                      >
+                        <item.icon aria-hidden="true" className="text-lagoon" size={21} />
+                        <span className="font-bold text-ink">{item.label}</span>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             </Reveal>

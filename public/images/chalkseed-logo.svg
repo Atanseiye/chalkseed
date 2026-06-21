@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" role="img" aria-labelledby="title desc">
+  <title id="title">ChalkSeed Initiative logo</title>
+  <desc id="desc">A sprouting seed above an open book beside the ChalkSeed Initiative wordmark.</desc>
+  <defs>
+    <linearGradient id="leafGradient" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#249d4f"/>
+      <stop offset="1" stop-color="#0d7139"/>
+    </linearGradient>
+    <linearGradient id="seedGradient" x1="0.18" x2="0.86" y1="0.14" y2="0.92">
+      <stop offset="0" stop-color="#f8c939"/>
+      <stop offset="1" stop-color="#e9a719"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(26 17)">
+    <path d="M120 99 C120 73 140 50 181 34" fill="none" stroke="#178a43" stroke-width="11" stroke-linecap="round"/>
+    <path d="M120 99 C112 66 86 39 40 34 C55 67 79 85 120 99Z" fill="url(#leafGradient)"/>
+    <path d="M124 96 C139 57 171 34 222 29 C214 67 183 92 124 96Z" fill="url(#leafGradient)"/>
+    <path d="M121 98 L121 143" fill="none" stroke="#178a43" stroke-width="11" stroke-linecap="round"/>
+
+    <path d="M119 146 C84 124 47 120 10 133" fill="none" stroke="#1d2b2a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M119 146 C154 124 191 120 228 133" fill="none" stroke="#1d2b2a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M119 169 C88 145 48 141 10 151" fill="none" stroke="#1d2b2a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M119 169 C150 145 190 141 228 151" fill="none" stroke="#1d2b2a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M119 169 C116 158 103 150 83 147" fill="none" stroke="#1d2b2a" stroke-width="9" stroke-linecap="round"/>
+    <path d="M119 169 C122 158 135 150 155 147" fill="none" stroke="#1d2b2a" stroke-width="9" stroke-linecap="round"/>
+
+    <ellipse cx="119" cy="125" rx="28" ry="38" transform="rotate(39 119 125)" fill="url(#seedGradient)"/>
+    <path d="M77 7 L94 39" stroke="#edae1d" stroke-width="10" stroke-linecap="round"/>
+    <path d="M118 0 L118 34" stroke="#edae1d" stroke-width="10" stroke-linecap="round"/>
+    <path d="M160 7 L143 39" stroke="#edae1d" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(300 56)">
+    <text x="0" y="66" fill="#1d2b2a" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="800">Chalk</text>
+    <text x="268" y="66" fill="#178a43" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="800">Seed</text>
+    <text x="10" y="134" fill="#1d2b2a" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="500" letter-spacing="22">Initiative</text>
+  </g>
+</svg>

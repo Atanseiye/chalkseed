@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BookOpenCheck, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { navigation } from "@/lib/site";
 
 export function SiteFooter() {
@@ -10,16 +10,16 @@ export function SiteFooter() {
       <div className="container-pad px-5 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.8fr_0.8fr]">
           <div>
-            <Link href="/" className="inline-flex items-center gap-3 font-black">
-              <span className="flex h-10 w-10 items-center justify-center rounded-md bg-seed text-ink">
-                <BookOpenCheck aria-hidden="true" size={22} />
-              </span>
-              <span>
-                ChalkSeed Initiative
-                <span className="block text-sm font-semibold text-white/64">
-                  Planting learning where opportunity is scarce.
-                </span>
-              </span>
+            <Link
+              href="/"
+              className="inline-flex rounded-lg bg-white px-4 py-3"
+              aria-label="ChalkSeed Initiative home"
+            >
+              <img
+                src="/images/chalkseed-logo.svg"
+                alt=""
+                className="h-auto w-[230px] max-w-full"
+              />
             </Link>
             <p className="mt-5 max-w-xl leading-7 text-white/70">
               We help children in underserved communities access reading support,

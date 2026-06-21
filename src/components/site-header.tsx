@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpenCheck, HandHeart, Menu, X } from "lucide-react";
+import { HandHeart, Menu, X } from "lucide-react";
 import { useState } from "react";
 import { navigation } from "@/lib/site";
 
@@ -15,19 +15,15 @@ export function SiteHeader() {
       <div className="container-pad flex min-h-16 items-center justify-between px-5 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="flex items-center gap-3 font-black text-ink"
+          className="flex items-center"
           aria-label="ChalkSeed Initiative home"
           onClick={() => setOpen(false)}
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-md bg-lagoon text-white">
-            <BookOpenCheck aria-hidden="true" size={22} />
-          </span>
-          <span className="leading-tight">
-            ChalkSeed
-            <span className="block text-xs font-bold uppercase tracking-[0.12em] text-leaf">
-              Initiative
-            </span>
-          </span>
+          <img
+            src="/images/chalkseed-logo.svg"
+            alt=""
+            className="h-auto w-[158px] sm:w-[188px] lg:w-[206px]"
+          />
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main navigation">

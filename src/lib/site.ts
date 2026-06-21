@@ -185,6 +185,7 @@ export const founderProfile = {
   name: "Catherine Olusola",
   title: "Founder, ChalkSeed Initiative",
   location: "Ekiti State, Nigeria",
+  image: "/images/catherine-olusola-founder.png",
   summary:
     "Catherine Olusola is a retired senior education professional and instructional leader with over 25 years of progressive experience in teaching, mentorship, classroom leadership, and school administration.",
   highlights: [

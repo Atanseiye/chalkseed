@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     "volunteer tutoring",
     "Nigeria education"
   ],
+  icons: {
+    icon: "/favicon.svg"
+  },
   openGraph: {
     title: "ChalkSeed Initiative",
     description:
